@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONAR - Tu Portal de Musica</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Seccion de Inicio -->
+    <section id="inicio" class="seccion-inicio">
+        <div class="inicio-contenido">
+            <div class="inicio-logo">
+                <span class="inicio-icono">&#9835;</span>
+                <h1>SONAR</h1>
+            </div>
+            <p class="inicio-descripcion">Tu portal de musica favorito. Descubre y escucha las mejores canciones de tus artistas preferidos.</p>
+            <a href="#menu" class="boton-comenzar">Comenzar a Escuchar</a>
+        </div>
+    </section>
+
+    <!-- Menu Principal -->
+    <main id="menu" class="contenedor-principal">
+        <header class="encabezado">
+            <a href="#inicio" class="enlace-inicio">Ir al Inicio</a>
+            <div class="logo">
+                <span class="logo-icono">&#9835;</span>
+                <span class="logo-texto">SONAR</span>
+            </div>
+            <p class="eslogan">Tu portal de musica favorito</p>
+        </header>
+
+        <h2 class="titulo">Selecciona un Artista</h2>
+
+        <div class="cuadricula-tarjetas">
+            <!-- Bad Bunny -->
+            <a href="#badbunny" class="tarjeta">
+                <div class="tarjeta-imagen">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-QtbYply8rgiIybJ3VAgXwJrSYvRizE.png" alt="Bad Bunny">
+                </div>
+                <div class="tarjeta-contenido">
+                    <h3>Bad Bunny</h3>
+                    <p>Reggaeton / Latino</p>
+                    <span class="cantidad-canciones">4 canciones</span>
+                </div>
+            </a>
+
+            <!-- Nicky Jam -->
+            <a href="#nickyjam" class="tarjeta">
+                <div class="tarjeta-imagen">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-WXAOMgpJjOEHuJYZjX1PVwuAAAIgIi.png" alt="Nicky Jam">
+                </div>
+                <div class="tarjeta-contenido">
+                    <h3>Nicky Jam</h3>
+                    <p>Reggaeton / Urbano</p>
+                    <span class="cantidad-canciones">1 cancion</span>
+                </div>
+            </a>
+
+            <!-- Billie Eilish -->
+            <a href="#billieeilish" class="tarjeta">
+                <div class="tarjeta-imagen">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-NsTjLJ9gzSXvdA5mQpo1D9e1ZlI4aY.png" alt="Billie Eilish">
+                </div>
+                <div class="tarjeta-contenido">
+                    <h3>Billie Eilish</h3>
+                    <p>Pop / Alternativo</p>
+                    <span class="cantidad-canciones">4 canciones</span>
+                </div>
+            </a>
+
+            <!-- Shakira -->
+            <a href="#shakira" class="tarjeta">
+                <div class="tarjeta-imagen">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-WJbUJ9gkuGmxVMdhyq4MJCcErDtiMV.png" alt="Shakira">
+                </div>
+                <div class="tarjeta-contenido">
+                    <h3>Shakira</h3>
+                    <p>Pop Latino / Dance</p>
+                    <span class="cantidad-canciones">3 canciones</span>
+                </div>
+            </a>
+        </div>
+
+        <footer class="pie-pagina">
+            <a href="#inicio" class="enlace-pie">Volver al Inicio</a>
+            <p>SONAR 2024 - Todos los derechos reservados</p>
+        </footer>
+    </main>
+
+    <!-- Modal Bad Bunny -->
+    <section id="badbunny" class="modal-artista">
+        <div class="modal-fondo"></div>
+        <div class="modal-contenido">
+            <a href="#menu" class="boton-cerrar">&#10005;</a>
+            <div class="modal-cabecera">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-QtbYply8rgiIybJ3VAgXwJrSYvRizE.png" alt="Bad Bunny" class="modal-imagen">
+                <div class="modal-info">
+                    <h2>Bad Bunny</h2>
+                    <p>Reggaeton / Latino</p>
+                </div>
+            </div>
+            <div class="lista-canciones">
+                <div class="cancion-item">
+                    <span class="numero-cancion">01</span>
+                    <div class="info-cancion">
+                        <h4>Titi Me Pregunto</h4>
+                        <p>Un Verano Sin Ti</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Bad%20Bunny%20-%20Tit%C3%AD%20Me%20Pregunt%C3%B3%20%28Video%20Oficial%29%20%20Un%20Verano%20Sin%20Ti-otnoCEYiVaZkbp39LCCaSxlJtXwM3l.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="cancion-item">
+                    <span class="numero-cancion">02</span>
+                    <div class="info-cancion">
+                        <h4>Me Porto Bonito</h4>
+                        <p>ft. Chencho Corleone - Un Verano Sin Ti</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Bad%20Bunny%20ft.%20Chencho%20Corleone%20-%20Me%20Porto%20Bonito%20%28Video%20Oficial%29%20%20Un%20Verano%20Sin%20Ti-xyeFrg0JUrV1oG7JBjGt5L0msMfbO2.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="cancion-item">
+                    <span class="numero-cancion">03</span>
+                    <div class="info-cancion">
+                        <h4>Callaita</h4>
+                        <p>Single</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/BAD%20BUNNY%20-%20CALLA%C3%8DTA%20%28Video%20Oficial%29-qHrArfj1Y2TIVhghrv6OcDgCGl8MPQ.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="cancion-item">
+                    <span class="numero-cancion">04</span>
+                    <div class="info-cancion">
+                        <h4>Dakiti</h4>
+                        <p>ft. Jhay Cortez</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/BAD%20BUNNY%20x%20JHAY%20CORTEZ%20-%20D%C3%81KITI%20%28Video%20Oficial%29-PNuAIiWJwRpSvJYsDeiUXJTep57d1B.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+            <a href="#menu" class="boton-regresar">Regresar al Menu Principal</a>
+        </div>
+    </section>
+
+    <!-- Modal Nicky Jam -->
+    <section id="nickyjam" class="modal-artista">
+        <div class="modal-fondo"></div>
+        <div class="modal-contenido">
+            <a href="#menu" class="boton-cerrar">&#10005;</a>
+            <div class="modal-cabecera">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-WXAOMgpJjOEHuJYZjX1PVwuAAAIgIi.png" alt="Nicky Jam" class="modal-imagen">
+                <div class="modal-info">
+                    <h2>Nicky Jam</h2>
+                    <p>Reggaeton / Urbano</p>
+                </div>
+            </div>
+            <div class="lista-canciones">
+                <div class="cancion-item">
+                    <span class="numero-cancion">01</span>
+                    <div class="info-cancion">
+                        <h4>X (Equis)</h4>
+                        <p>ft. J Balvin</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/X%20%28EQUIS%29%20-%20Nicky%20Jam%20x%20J.%20Balvin%20%20Video%20Oficial%20%20%28Prod.%20Afro%20Bros%20%26%20Jeon%29-9fiVzoFor8Xcv6aB7yKXphaDeU5mEl.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+            <a href="#menu" class="boton-regresar">Regresar al Menu Principal</a>
+        </div>
+    </section>
+
+    <!-- Modal Billie Eilish -->
+    <section id="billieeilish" class="modal-artista">
+        <div class="modal-fondo"></div>
+        <div class="modal-contenido">
+            <a href="#menu" class="boton-cerrar">&#10005;</a>
+            <div class="modal-cabecera">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-NsTjLJ9gzSXvdA5mQpo1D9e1ZlI4aY.png" alt="Billie Eilish" class="modal-imagen">
+                <div class="modal-info">
+                    <h2>Billie Eilish</h2>
+                    <p>Pop / Alternativo</p>
+                </div>
+            </div>
+            <div class="lista-canciones">
+                <div class="cancion-item">
+                    <span class="numero-cancion">01</span>
+                    <div class="info-cancion">
+                        <h4>Bad Guy</h4>
+                        <p>When We All Fall Asleep, Where Do We Go?</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Billie%20Eilish%20-%20bad%20guy%20%28video%20oficial%20%20espa%C3%B1ol%29-DuqMrV4rn724N53cF0zjjPDTlGR7qZ.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="cancion-item">
+                    <span class="numero-cancion">02</span>
+                    <div class="info-cancion">
+                        <h4>Everything I Wanted</h4>
+                        <p>Single</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Billie%20Eilish%20-%20everything%20i%20wanted-PMS18GD77kZd8jZRH8QdFoiR2fa7Xt.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="cancion-item">
+                    <span class="numero-cancion">03</span>
+                    <div class="info-cancion">
+                        <h4>Lovely</h4>
+                        <p>ft. Khalid</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Billie%20Eilish%2C%20Khalid%20-%20lovely-gjKVlIAkuvtnt1vpdLm8pbE5B38VeB.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="cancion-item">
+                    <span class="numero-cancion">04</span>
+                    <div class="info-cancion">
+                        <h4>Ocean Eyes</h4>
+                        <p>Dont Smile at Me</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Billie%20Eilish%20-%20ocean%20eyes%20%28Official%20Music%20Video%29-3xhXTHsM5ACbWKQ8wdtWzYJJc80a5w.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+            <a href="#menu" class="boton-regresar">Regresar al Menu Principal</a>
+        </div>
+    </section>
+
+    <!-- Modal Shakira -->
+    <section id="shakira" class="modal-artista">
+        <div class="modal-fondo"></div>
+        <div class="modal-contenido">
+            <a href="#menu" class="boton-cerrar">&#10005;</a>
+            <div class="modal-cabecera">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-WJbUJ9gkuGmxVMdhyq4MJCcErDtiMV.png" alt="Shakira" class="modal-imagen">
+                <div class="modal-info">
+                    <h2>Shakira</h2>
+                    <p>Pop Latino / Dance</p>
+                </div>
+            </div>
+            <div class="lista-canciones">
+                <div class="cancion-item">
+                    <span class="numero-cancion">01</span>
+                    <div class="info-cancion">
+                        <h4>Waka Waka (Esto es Africa)</h4>
+                        <p>Cancion Oficial Copa Mundial FIFA 2010</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Waka%20Waka%20%28Esto%20es%20Africa%29%20%28Cancion%20Oficial%20de%20la%20Copa%20Mundial%20de%20la%20FIFA%20Sudafrica%202010%29-cAYPufXDvDJotpghaRQ4vkbvayb2tz.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="cancion-item">
+                    <span class="numero-cancion">02</span>
+                    <div class="info-cancion">
+                        <h4>Hips Dont Lie</h4>
+                        <p>ft. Wyclef Jean</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Shakira%20-%20Hips%20Don%27t%20Lie%20%28featuring%20Wyclef%20Jean%29%20%28Official%204K%20Video%29%20ft.%20Wyclef%20Jean-Tp07qoFu71VxZd0oz5xvaLX547Z0gq.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+                <div class="cancion-item">
+                    <span class="numero-cancion">03</span>
+                    <div class="info-cancion">
+                        <h4>Chantaje</h4>
+                        <p>ft. Maluma</p>
+                    </div>
+                    <audio controls>
+                        <source src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Shakira%20-%20Chantaje%20%28Official%20Video%29%20ft.%20Maluma-ej7Um1h3PjP7Jetg6lL4IU2NejvRYJ.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+            <a href="#menu" class="boton-regresar">Regresar al Menu Principal</a>
+        </div>
+    </section>
+
+</body>
+</html>
